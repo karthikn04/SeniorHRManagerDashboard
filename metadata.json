@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Remix: Remix: Remix: Remix: HRMS Recruitment Dashboard",
+  "description": "Premium enterprise HRMS recruitment dashboard for a multinational mining company, featuring 9 role-specific executive dashboard views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
